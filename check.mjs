@@ -1,0 +1,12 @@
+import {getLlama,LlamaChatSession} from "node-llama-cpp";
+let input="";
+for await(const chunk of process.stdin) input+=chunk;
+const {messages,format}=JSON.parse(input);
+const llama=await getLlama({gpu:false,build:"never"});
+const model=await llama.loadModel({modelPath:process.env.TENDER_GGUF});
+const context=await model.createContext({contextSize:3072});
+const grammar=await llama.createGrammarForJsonSchema(format);
+const session=new LlamaChatSession({contextSequence:context.getSequence(),systemPrompt:messages[0].content});
+const result=await session.prompt(messages[1].content,{grammar,temperature:0,maxTokens:180});
+console.log(JSON.stringify(JSON.parse(result)));
+await llama.dispose();

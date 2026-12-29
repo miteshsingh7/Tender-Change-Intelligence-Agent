@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tender Desk — Amendment review</title>
+<style>
+:root{color-scheme:light;--pine:#123e33;--focus:#126448;--ink:#202922;--dim:#647066;--rule:#dcdfd7;--paper:#fffefa;--rail:#f5f5f0;--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid transparent;background:none;margin:0;min-width:0;border-radius:5px}
+button,select{cursor:pointer}button{font-size:13px;font-weight:540;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 12px;white-space:nowrap}
+button:hover:not(:disabled){background:#eaece6}button:disabled{opacity:.38;cursor:default}
+input::placeholder,textarea::placeholder{color:#727d73}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #bc8623;outline-offset:2px}
+input,select,textarea{background:var(--paper);border-color:#cfd4ca}
+svg{width:16px;height:16px;vertical-align:middle;flex:none}
+h1,h2,p{margin:0}a{color:var(--focus);text-underline-offset:3px}
+.bar,.row,.brand,.tools,.flex,.actions,.turn,.meta{display:flex;align-items:center}
+.bar,.row,.turn{justify-content:space-between}
+.bar{height:62px;background:var(--pine);color:#fffef4;padding:0 clamp(18px,2.35vw,42px);gap:14px}
+.brand{font:600 23px/1 var(--serif);letter-spacing:-.8px;white-space:nowrap;gap:11px}
+.brand svg{width:30px;height:31px}
+#source{padding-left:20px;border-left:1px solid #4e7065;font:400 13px/1.6 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:0;color:#d2e0d8;margin-left:9px}
+.tools{gap:13px}.tools button{color:#f6faf5}.tools button:hover:not(:disabled){background:#2a5246}
+#export{border-color:#658278}#storage{font-size:12px;color:#c0d4c7}
+.workspace{display:grid;grid-template-columns:clamp(316px,28vw,410px) minmax(0,1fr);height:calc(100vh - 62px);height:calc(100dvh - 62px)}
+aside{display:flex;min-height:0;flex-direction:column;background:var(--rail);border-right:1px solid var(--rule)}
+.filter{padding:23px 22px 12px}.filter h1{font-size:19px;font-weight:630;letter-spacing:-.4px}
+.filter .row{gap:10px}#count{font-size:13px;font-weight:450;color:var(--dim);font-variant-numeric:tabular-nums;margin-left:5px;letter-spacing:0}
+#only{padding:6px 8px;font-size:12px;color:#526256;font-weight:550;gap:5px}
+#only[aria-pressed=true],#watch[aria-pressed=true]{color:#104733;background:#deeade}
+[aria-pressed=true] svg,.entry .star svg{fill:#1e624a}
+#searchbox{position:relative;margin:17px 0 12px}#searchbox svg{position:absolute;top:11px;left:11px;color:#798379}
+#query{width:100%;padding:9px 28px 9px 34px;line-height:1.35;font-size:14px}
+kbd{font:12px/1 var(--mono);color:#617269;padding:3px 5px;border-radius:4px;border:1px solid #d4d8d0;background:#fafaf6}
+#searchbox kbd{position:absolute;right:10px;top:9px;pointer-events:none}
+#query:not(:placeholder-shown)+kbd{display:none}
+select{font-size:13px;height:34px;padding:0 6px;border:1px solid #d4d9d1}#type{flex:1}#status{width:39%}
+#reset{padding:3px 0;color:var(--focus);font-size:12px}#reset[hidden]{display:none}
+#items{border-top:1px solid var(--rule);overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#bdc8be transparent}
+.entry{padding:15px 22px;display:block;width:100%;border:0;border-bottom:1px solid var(--rule);border-radius:0;text-align:left;white-space:normal}
+.entry[aria-current=true]{background:#e0ece2;box-shadow:inset 3px 0 #156147}
+.entry[aria-current=true]:hover{background:#dce9de}
+.entry:focus-visible{outline-offset:-3px}
+.entry strong{display:block;font-size:14px;line-height:1.38;font-weight:570;margin:5px 0;letter-spacing:-.1px;overflow-wrap:anywhere}
+.entry .num{color:#626e65;font:11px/1.25 var(--mono);word-break:break-word}
+.entry .flex{font-size:12px;font-weight:430;gap:7px;color:#5d695e;flex-wrap:wrap}
+.entry .star{color:var(--focus);margin-left:5px}.entry .star svg{width:13px;height:13px}
+.entry .end{margin-left:auto;font-weight:500;color:#235540;font-variant-numeric:tabular-nums}
+.entry .row{min-height:16px;gap:5px}.entry .state{font-size:11px;color:#48584c}
+aside footer{padding:13px 22px;border-top:1px solid var(--rule);font-size:12px;color:var(--dim);display:flex;gap:6px;align-items:center;justify-content:space-between}
+aside footer a{color:var(--dim);white-space:nowrap}aside footer svg{width:12px}
+#detail{min-width:0;overflow:auto;scrollbar-width:thin}
+.inner{max-width:920px;margin:auto;padding:0 clamp(28px,5.2vw,88px) 32px}
+.turn{height:58px;border-bottom:1px solid var(--rule);color:#627067;font-size:13px;padding:0 clamp(28px,3vw,52px);gap:10px}
+.turn .flex,.actions,.meta{gap:10px}.turn .flex{font-variant-numeric:tabular-nums}
+.turn button{padding:6px;border:1px solid var(--rule);color:#28362c}
+#watch{font-weight:520;gap:6px;padding:6px 9px;color:var(--focus)}
+.meta{margin:clamp(24px,4.5vh,52px) 0 12px;flex-wrap:wrap;font:12px/1.5 var(--mono);color:var(--dim);overflow-wrap:anywhere}
+.meta .sep{color:#a6afa4}.status{display:inline-flex;align-items:center;gap:6px;font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.dot{display:inline-block;width:7px;height:7px;background:#bd8428;border-radius:50%}.dot.Confirmed{background:#247553}.dot.Dismissed{background:#959e96}
+h2{font:500 clamp(29px,3.05vw,44px)/1.12 var(--serif);letter-spacing:-1.15px;margin:0 0 clamp(22px,3.8vh,38px);text-wrap:balance;overflow-wrap:anywhere}
+.review{margin-top:25px;border-top:1px solid var(--rule);padding-top:18px}
+.review label{font-size:13px;font-weight:570;display:block;margin-bottom:7px}
+textarea{display:block;width:100%;padding:10px 12px;resize:vertical;height:52px;min-height:42px;background:#fcfcf8}
+.actions{margin-top:15px;flex-wrap:wrap;justify-content:flex-end}
+.actions button{padding:10px 18px;font-size:14px;font-weight:550}.outline{border-color:#c7d0c5}
+button.primary{background:#11533e;color:white}button.primary:hover:not(:disabled){background:#0b402e}
+.actions .quiet{margin-right:auto;font-size:12px;color:#6b746c}
+.empty{padding:28px 22px;color:#546057}.empty button{margin-top:10px}
+#toast:not(:empty){position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#1d342b;color:#fff;padding:12px 20px;box-shadow:0 4px 24px #141b131c;display:flex;align-items:center;border-radius:6px;gap:12px;z-index:5}
+#toast button{padding:4px 6px;color:#efdb99;text-decoration:underline}#toast button:hover{background:#305440}
+.mobile{display:none}#file[hidden]{display:none}
+@media(min-width:1550px){.inner{max-width:1020px}}
+@media(max-height:800px) and (min-width:761px){
+ .turn{height:46px}.meta{margin:18px 0 8px}h2{margin-bottom:20px;font-size:34px}.review{margin-top:16px;padding-top:13px}
+ .inner .sheet .subject{padding-top:14px}.inner .sheet .dates{margin:12px 0}.inner .sheet .calendar{margin:14px 0;padding:10px 0}.inner .sheet .reading{margin-top:6px}.inner{padding-bottom:16px}
+}
+@media(max-width:1080px){.inner{padding:0 30px 30px}#storage{display:none}.actions .quiet{display:none}.actions{justify-content:flex-start}.filter,.entry{padding-left:17px;padding-right:17px}.bar{height:56px}.workspace{height:calc(100dvh - 56px)}}
+@media(max-width:760px){
+ .workspace{display:block}.workspace aside,.workspace article{height:100%}.workspace aside{display:none}body.listing aside{display:flex;border:0}body.listing article{display:none}
+ .mobile{display:inline-flex}.turn .desktop,#source,#searchbox kbd{display:none}.turn{padding:0 15px;height:51px;gap:5px}.turn .flex{gap:7px}.turn button.mobile{border:none;padding-left:0}
+ .inner{padding:0 20px 24px}.meta{margin:22px 0 10px}h2{font-size:30px;margin-bottom:23px}
+ .brand{font-size:19px;gap:7px}.brand svg{width:25px;height:25px}.bar{padding:0 15px;gap:8px}.tools{gap:4px}.tools button{font-size:12px;padding:7px 9px}.tools button svg{display:none}
+ .review{margin-top:16px}.actions{gap:7px}.actions button{padding:9px 12px;font-size:13px}
+ input,textarea,#query,select{font-size:16px}.entry strong{font-size:16px}.entry .flex{font-size:13px}
+}
+@media(max-width:420px){.tools button{padding:6px}.brand{font-size:18px}.brand svg{width:22px}.inner{padding-left:16px;padding-right:16px}#watch{padding:6px}.turn .flex{font-size:12px}.actions svg{display:none}}
+@media(prefers-reduced-motion:no-preference){button{transition:background-color .14s}}
+@media print{header.bar,aside,.turn,.actions,#toast{display:none}.workspace{display:block;height:auto}#detail{overflow:visible}.inner{max-width:none;margin:0;padding:0}.sheet mark{print-color-adjust:exact}}
+__SHEET_CSS__
+</style></head>
+<body>
+<header class="bar">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><path d="M2 9 23 3l6 21L8 30z" fill="#e9c275"/><path d="M7 3h21v24H7z" stroke="#123e33" stroke-width="1.8" fill="#f3f4e9"/><path d="M12 9h11M12 14h11M12 19h7" stroke="#16473b" stroke-width="1.7"/></svg>Tender Desk<span id="source"></span></div>
+<div class="tools"><span id="storage"></span><button id="load" title="Open a saved review JSON file">Open file</button><button id="export" title="Export all decisions and notes">Export</button><input id="file" type="file" accept=".json,application/json" hidden></div>
+</header>
+<main class="workspace">
+<aside aria-label="Review queue">
+<div class="filter">
+<div class="row"><h1>Review queue <span id="count"></span></h1><button id="only" aria-pressed="false">Watchlist</button></div>
+<div id="searchbox"><input type="search" id="query" placeholder="Search tenders or IDs" aria-label="Search tenders or IDs"><kbd>/</kbd></div>
+<div class="row"><select id="status" aria-label="Review status"><option>Pending</option><option>Confirmed</option><option>Dismissed</option><option value="">All statuses</option></select><select id="type" aria-label="Change type"><option value="">All changes</option></select></div>
+</div>
+<div id="items"></div>
+<footer><a href="https://iitpkd.ac.in/closed-tenders" rel="noopener noreferrer" target="_blank">Issuer archive ↗</a><button id="reset">Clear filters</button></footer>
+</aside>
+<article id="detail" aria-label="Tender change"></article>
+</main>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+const archive=__EVENTS__;
+const $=id=>document.getElementById(id);
+const escapeText=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const paths={prev:'M15 5l-7 7 7 7',forward:'M9 5l7 7-7 7',doc:'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5',watch:'M6 3h12v18l-6-4-6 4z',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0M15 15l6 6',open:'M10 5H5v14h14v-5M14 3h7v7M21 3L10 14',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',upload:'M12 16V3M7 8l5-5 5 5M4 15v5h16v-5',check:'M4 12l5 5L20 6',close:'M5 5l14 14M19 5 5 19',next:'M4 12h16m-7-7 7 7-7 7',back:'M20 12H4m7-7-7 7 7 7'};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="'+paths[k]+'"/></svg>';
+for(let [id,name] of [['load','upload'],['export','download'],['only','watch'],['searchbox','search']])$(id).insertAdjacentHTML('afterbegin',icon(name));
+const statuses=['Pending','Confirmed','Dismissed'];
+let storageOk=true;
+let data=archive,selected='',only=false,timer,position=0,filtered=[],local=true;
+const key='tender-desk-2';
+let saved={reviews:{},watch:[]};
+try{const cached=JSON.parse(localStorage.getItem(key));if(cached&&Array.isArray(cached.watch)&&cached.reviews)saved=cached}catch{}
+let reviews=saved.reviews,watched=new Set(saved.watch);
+function state(x){const value=reviews[x.event]?.[0];return statuses.includes(value)?value:'Pending'}
+function persist(){
+ if(!local){$('storage').textContent='Export before closing';return}
+ try{localStorage.setItem(key,JSON.stringify({reviews,watch:[...watched]}));$('storage').textContent='Saved in this browser'}
+ catch{storageOk=false;$('storage').textContent='Export before closing'}
+}
+function notify(msg,undo){
+ clearTimeout(timer);$('toast').textContent=msg;
+ if(undo){const b=document.createElement('button');b.className='small';b.textContent='Undo';b.onclick=()=>{undo();$('toast').textContent=''};$('toast').append(b)}
+ timer=setTimeout(()=>$('toast').textContent='',5000);
+}
+function options(){
+ $('type').innerHTML='<option value="">All changes</option>'+[...new Set(data.map(x=>x.field))].sort().map(t=>'<option value="'+escapeText(t)+'">'+escapeText(t)+'</option>').join('');
+}
+function clearFilters(){
+ $('query').value='';$('type').value='';$('status').value='';only=false;$('items').scrollTop=0;render()
+}
+
+const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const days='Sunday Monday Tuesday Wednesday Thursday Friday Saturday'.split(' ');
+const DAY=86400000;
+function dateInfo(value){
+ if(!/^\d{4}-\d\d-\d\d(?: \d\d:\d\d)?$/.test(value))return null;
+ const t=Date.parse(value.slice(0,10)+'T00:00:00Z');
+ if(!Number.isFinite(t)||new Date(t).toISOString().slice(0,10)!==value.slice(0,10))return null;
+ const d=new Date(t),day=d.getUTCDate(),month=months[d.getUTCMonth()];
+ return {t,date:day+' '+month+' '+d.getUTCFullYear(),short:day+' '+month,day:days[d.getUTCDay()],hm:value.slice(11)}
+}
+function diffDates(x){
+ const a=dateInfo(x.old.value),b=dateInfo(x.new.value);
+ if(!a||!b)return null;
+ const shift=Math.round((b.t-a.t)/DAY);
+ const label=shift?Math.abs(shift)+' day'+(Math.abs(shift)===1?'':'s')+(shift<0?' earlier':' later'):'Time changed';
+ return {a,b,shift,label}
+}
+function strip(d){
+ const length=Math.abs(d.shift);
+ if(!length||length>14)return '';
+ const pad=Math.max(1,Math.floor((13-length)/2)),first=Math.min(d.a.t,d.b.t);
+ let cells='';
+ for(let j=-pad;j<=length+pad;j++){
+  const t=first+j*DAY,dt=new Date(t),day=dt.getUTCDate();
+  const kind=[j<0||j>length?'pad':'span',j===0?'start':'',j===length?'end':'',
+   t===d.a.t?'origin':'',t===d.b.t?'revised':''].join(' ');
+  cells+='<div class="cell '+kind+'"><small>'+(day===1?months[dt.getUTCMonth()]:days[dt.getUTCDay()].slice(0,3))+'</small><span class="track"><b>'+day+'</b></span></div>'
+ }
+ return '<div class="calendar '+(length>10?'wide':'')+'" aria-hidden="true">'+cells+'</div>';
+}
+function stamp(name,d){
+ return '<div class="stamp"><small>'+name+'</small><div class="date">'+d.date+'</div><div class="weekday">'+d.day+' · '+(d.hm||'Time unspecified')+'</div></div>'
+}
+function highlight(x,k){
+ const txt=x[k].text;
+ if(dateInfo(x[k].value)){
+  const matches=[...txt.matchAll(/\b\d{1,2}[.\/ -](?:\d{1,2}|[a-z]{3,9})[.\/ -]20\d\d\b(?:[ ,]*(?:(?:at|by|and)\s+)?\d{1,2}[:.]?\s?\d{2}\s*(?:am|pm|hours|hrs)?)?/ig)];
+  if(!matches.length)return escapeText(txt);
+  const match=matches.at(-1),i=match.index;
+  return escapeText(txt.slice(0,i))+'<mark>'+escapeText(match[0])+'</mark>'+escapeText(txt.slice(i+match[0].length))
+ }
+ const tokens=s=>s.match(/\s+|[\p{L}\p{N}]+(?:[.,]\d+)*|[^\s]/gu)||[];
+ const counts=new Map();
+ for(const part of tokens(x[k==='new'?'old':'new'].text)){
+  const key=part.toLowerCase();counts.set(key,(counts.get(key)||0)+1)
+ }
+ return tokens(txt).map(part=>{
+   const key=part.toLowerCase(),n=counts.get(key)||0;
+   if(n)counts.set(key,n-1);
+   return n||/^\s+$/.test(part)?escapeText(part):'<mark>'+escapeText(part)+'</mark>'
+ }).join('').replace(/<\/mark>(\s*)<mark>/g,'$1')
+}
+function pane(x,k){
+ const r=x[k],src=k==='old'?'original':'amendment',page=Number.isInteger(r.page)&&r.page>0?r.page:null;
+ let url='';
+ try{const parsed=new URL(x[src]);if(parsed.protocol==='https:'&&!parsed.username&&!parsed.password){if(page)parsed.hash='page='+page;url=parsed.href}}catch{}
+ const name=src==='original'?'Original':'Amendment';
+ const tag=icon('doc')+name+(page?'<i>p. '+page+'</i>':'');
+ const ref=url?'<a class="cite" target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'" aria-label="Open '+src+' PDF'+(page?', page '+page:'')+'">'+tag+icon('open')+'</a>':'<span class="cite">'+tag+'</span>';
+ return '<section class="pane '+k+'">'+ref+'<div class="reading">'+(page?highlight(x,k):'No matching clause found. Check the original PDF.')+'</div></section>';
+}
+function sheet(x){
+ const d=diffDates(x);
+ const warnings=[...(x.warnings||[]),...(x.alternatives||[]).map(v=>'Other date on page '+v.page+' · '+v.value)].map(escapeText).join('<br>');
+ const summary=x.ambiguous?'Check manually':d?d.label:'';
+ return '<div class="sheet"><div class="subject"><span class="field-name">'+escapeText(x.field)+'</span><span class="shift '+(d&&d.shift<0?'earlier':'')+'">'+summary+'</span></div>'+
+  (warnings?'<div class="check">'+warnings+'</div>':'')+
+  (d?'<div class="dates">'+stamp('Original',d.a)+'<span class="arrow" aria-hidden="true">⟶</span>'+stamp('Revised',d.b)+'</div>'+(x.ambiguous?'':strip(d)):'')+
+  '<div class="evidence '+(d?'':'technical')+'">'+pane(x,'old')+pane(x,'new')+'</div></div>'
+}
+function entry(x,current){
+ const d=diffDates(x),st=state(x);
+ const dates=d&&!x.ambiguous?d.a.short+' → '+d.b.short:'';
+ return '<button class="entry" data-key="'+x.event+'" aria-current="'+(x===current)+'"><span class="row"><span class="num">'+escapeText(x.tid)+'</span>'+
+ (watched.has(x.tid)?'<span class="star">'+icon('watch')+'</span>':'')+(st==='Pending'?'':'<span class="state">'+st+'</span>')+
+ '</span><strong>'+escapeText(x.title)+'</strong><span class="flex">'+escapeText(x.field)+'<span class="end">'+(x.ambiguous?'Check manually':dates)+'</span></span></button>'
+}
+function showList(on){
+ document.body.classList.toggle('listing',on);
+ if(on)$('items').querySelector('[aria-current=true]')?.scrollIntoView?.({block:'nearest'});
+}
+function render(){
+ const q=$('query').value.toLowerCase().trim(),kind=$('type').value,filter=$('status').value;
+ filtered=data.filter(d=>(!only||watched.has(d.tid))&&(!kind||kind===d.field)&&(!filter||filter===state(d))&&(d.title+' '+d.tid).toLowerCase().includes(q));
+ $('source').textContent=local?'IIT Palakkad archive  ·  2024–2026':'Imported reviews';
+ $('only').setAttribute('aria-pressed',String(only));
+ $('count').textContent=filtered.length;
+ const d=filtered.find(x=>x.event===selected)||filtered[0];
+ if(!d){
+ $('items').innerHTML='<div class="empty">No matching changes</div>';
+ $('detail').innerHTML='<div class="empty"><h2>'+(only&&!watched.size?'Watchlist is empty':'No matching changes')+'</h2><p>'+(only&&!watched.size?'Use the bookmark on a tender to follow it.':'Try a different status or clear your filters.')+'</p><button id="showAll" class="outline">Show all changes</button></div>';
+ $('showAll').onclick=clearFilters;return}
+ selected=d.event;position=filtered.indexOf(d);
+ const scroll=$('items').scrollTop;
+ $('items').innerHTML=filtered.map(x=>entry(x,d)).join('');
+ $('items').scrollTop=scroll;
+ const watching=watched.has(d.tid),stamp=state(d),note=reviews[d.event]?.[1]||'';
+ $('detail').innerHTML='<div class="turn"><div class="flex"><button class="mobile" id="queue">'+icon('prev')+'Queue</button><span class="desktop">Change</span> '+(position+1)+' of '+filtered.length+
+ '<button title="Previous change (K)" aria-label="Previous change" id="back" '+(position===0?'disabled':'')+'>'+icon('prev')+'</button><button title="Next change (J)" aria-label="Next change" id="next" '+(position+1===filtered.length?'disabled':'')+'>'+icon('forward')+'</button></div>'+
+ '<button id="watch" aria-pressed="'+watching+'" title="Toggle watchlist (W)">'+icon('watch')+(watching?'Watching':'Watch')+'</button></div>'+
+ '<div class="inner"><div class="meta"><span>'+escapeText(d.tid)+'</span><span class="sep">/</span><span class="status"><i class="dot '+stamp+'"></i>'+stamp+'</span></div>'+
+ '<h2 aria-live="polite">'+escapeText(d.title)+'</h2>'+sheet(d)+
+ '<div class="review"><label for="note">Review note</label><textarea id="note" placeholder="Add a note for this change…">'+escapeText(note)+'</textarea>'+
+ '<div class="actions"><span class="quiet">'+(local&&storageOk?'J / K  ·  Next / previous':'Export to save')+'</span>'+
+ (stamp!=='Pending'?'<button class="outline" data-result="Pending">Reopen</button>':'')+
+ (stamp!=='Dismissed'?'<button class="outline" data-result="Dismissed">Dismiss</button>':'')+
+ (stamp!=='Confirmed'?'<button class="primary" data-result="Confirmed">'+icon('check')+'Confirm change</button>':'')+'</div></div></div>';
+ $('queue').onclick=()=>showList(true);
+ $('watch').onclick=()=>{watching?watched.delete(d.tid):watched.add(d.tid);persist();render()};
+ $('note').oninput=()=>{reviews[d.event]=[state(d),$('note').value,new Date().toISOString()];persist()};
+ $('next').onclick=()=>move(position+1);$('back').onclick=()=>move(position-1);
+}
+function move(n){if(!filtered[n])return;selected=filtered[n].event;render();$('detail').scrollTop=0;$('items').querySelector('[aria-current=true]')?.scrollIntoView?.({block:'nearest'})}
+$('items').onclick=e=>{const b=e.target.closest('[data-key]');if(b){selected=b.dataset.key;render();showList(false);$('detail').scrollTop=0}};
+$('detail').onclick=e=>{
+ const verdict=e.target.closest('[data-result]')?.dataset.result;if(!verdict)return;
+ const k=selected,prior=reviews[k],oldSource=data;
+ reviews[k]=[verdict,$('note').value,new Date().toISOString()];persist();
+ if($('status').value)selected=(filtered[position+1]||filtered[position-1])?.event||'';
+ render();$('detail').scrollTop=0;$('items').querySelector('[aria-current=true]')?.scrollIntoView?.({block:'nearest'});notify(verdict==='Pending'?'Change reopened':'Change '+verdict.toLowerCase(),()=>{if(oldSource!==data)return;if(prior)reviews[k]=prior;else delete reviews[k];selected=k;persist();render()});
+};
+for(const id of ['query','type','status'])$(id).oninput=()=>{selected='';$('items').scrollTop=0;render()};
+$('only').onclick=()=>{only=!only;selected='';$('items').scrollTop=0;render()};
+$('reset').onclick=clearFilters;
+$('export').onclick=()=>{
+ const out=data.map(d=>({...d,review:reviews[d.event]||['Pending','',''],watched:watched.has(d.tid)}));
+ const a=document.createElement('a');a.download='tender-reviews.json';
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+function importRows(rows){
+ if(!Array.isArray(rows)||!rows.length||rows.length>5000||new Set(rows.map(r=>r.event)).size!==rows.length||!rows.every(r=>
+ /^[a-f0-9]{64}$/.test(r.event)&&[r.title,r.tid,r.field,r.old?.text,r.old?.value,r.new?.text,r.new?.value].every(t=>typeof t==='string')&&
+ (!r.review||Array.isArray(r.review))&&(!r.warnings||Array.isArray(r.warnings))&&(!r.alternatives||Array.isArray(r.alternatives)&&r.alternatives.every(a=>a&&typeof a.value==='string'))))throw Error('Invalid review file');
+ data=rows;local=false;selected='';reviews=Object.fromEntries(data.map(r=>[r.event,r.review||['Pending','','']]));watched=new Set(data.filter(r=>r.watched).map(r=>r.tid));persist();
+ $('load').textContent='Archive';options();clearFilters();showList(false)
+}
+$('file').onchange=async()=>{
+ const f=$('file').files[0];if(!f)return;
+ try{if(f.size>15000000)throw Error('File too large');importRows(JSON.parse(await f.text()))}
+ catch{notify('Choose a valid review JSON export under 15 MB.')}
+ $('file').value=''
+};
+$('load').onclick=()=>{if(local)$('file').click();else if(confirm('Return to the archive? Export any changes you want to keep first.'))location.reload()};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
+ if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target?.tagName)){
+   if(e.key==='Escape')e.target.blur();return
+ }
+ const key=e.key.toLowerCase();
+ if(key==='/'){e.preventDefault();showList(true);$('query').focus();return}
+ if(key==='j'||key==='k'){move(position+(key==='j'?1:-1));showList(false)}
+ if(key==='w')$('watch')?.click()
+ if(key==='escape')showList(false)
+});
+options();persist();render();
+</script></body></html>
+
+

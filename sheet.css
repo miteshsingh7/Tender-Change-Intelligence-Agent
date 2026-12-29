@@ -1,0 +1,61 @@
+/* Shared by the Streamlit reader and the portable archive. */
+.sheet {
+  --hair: #dcded6;
+  --muted: #636c65;
+  --green: #0b5945;
+  --serif: "Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --mono: "SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font: 15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color: #202822;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.sheet * {box-sizing:border-box}
+.sheet .subject {display:flex;gap:12px;align-items:baseline;justify-content:space-between;border-top:1px solid #adb6ad;padding-top:19px}
+.sheet .field-name {font-size:17px;letter-spacing:-.27px;font-weight:620}
+.sheet .shift {font-size:14px;line-height:1.35;color:var(--green);font-weight:560}
+.sheet .earlier {color:#a33e21}
+.sheet .dates {display:grid;grid-template-columns:1fr 45px 1fr;align-items:center;text-align:left;margin:23px 0 20px}
+.sheet .stamp {padding-left:1px}
+.sheet .stamp:last-child {padding-left:clamp(16px,3vw,55px)}
+.sheet .source-name,.sheet .stamp small {font:500 13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--muted)}
+.sheet .date {margin:4px 0;font:normal clamp(25px,2.65vw,40px)/1.15 var(--serif);font-variant-numeric:lining-nums;letter-spacing:-.9px;color:#59615b}
+.sheet .stamp:last-child .date {color:var(--green);font-weight:600}
+.sheet .weekday {font-size:14px;color:#536059;font-variant-numeric:tabular-nums}
+.sheet .arrow {color:#7e8b81;font:30px Georgia,serif;line-height:1;text-align:center}
+.sheet .calendar {display:flex;margin:20px 0 23px;padding:11px 0 14px;border-bottom:1px solid var(--hair);border-top:1px solid var(--hair)}
+.sheet .cell {text-align:center;flex:1 1 0%;min-width:0;color:#667067}
+.sheet .cell small {display:block;font:11px/1.35 var(--mono);margin-bottom:6px;white-space:nowrap}
+.sheet .cell .track {display:block;height:30px;position:relative}
+.sheet .track b {position:relative;display:inline-grid;place-items:center;height:30px;min-width:30px;border-radius:50%;font-weight:500;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
+.sheet .span .track {background:#e2eee6;color:#19503e}
+.sheet .span.start .track {background:linear-gradient(to right,transparent 50%,#e2eee6 50%)}
+.sheet .span.end .track {background:linear-gradient(to left,transparent 50%,#e2eee6 50%)}
+.sheet .origin .track b {background:#fffefa;color:#505d53;border:1.5px solid #75877d}
+.sheet .revised .track b {background:#11583f;color:white;font-weight:650}
+.sheet .origin small,.sheet .revised small {color:#174c39;font-weight:700}
+.sheet .evidence {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;padding:0 0 4px}
+.sheet .technical {margin-top:21px}
+.sheet .pane {padding:0 clamp(14px,2vw,32px) 0 0}
+.sheet .pane+.pane {border-left:1px solid var(--hair);padding:0 0 0 clamp(14px,2vw,32px)}
+.sheet .cite,.sheet a.cite {font-size:13px;line-height:1.5;color:#375b50;text-underline-offset:3px;text-decoration:none;display:inline-flex;gap:6px;align-items:center;font-weight:570}
+.sheet a.cite:hover {text-decoration:underline;color:#063f2e}
+.sheet .cite i {color:#64796b;font-weight:400;font-style:normal}
+.sheet .reading {color:#323932;font:normal 17px/1.52 var(--serif);margin:10px 0 6px;white-space:pre-wrap}
+.sheet .technical .reading {font-size:18px}
+.sheet mark {color:inherit;padding:1px 0;border-radius:2px;background:#f7e9be;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sheet .pane.new mark {background:#d7ebd9;color:#0b462b}
+.sheet .check {padding:11px 15px;border-left:3px solid #b36a28;color:#714316;background:#fff3dd;margin:14px 0;font-size:14px}
+@media(max-width:1120px){
+  .sheet .cell .track,.sheet .track b{height:25px}
+  .sheet .track b{min-width:25px;font-size:13px}
+}
+@media(max-width:580px){
+ .sheet .stamp:last-child{padding-left:5px}.sheet .dates{grid-template-columns:1fr 29px 1fr;margin:15px 0}
+ .sheet .date{font-size:clamp(18px,5.45vw,25px);letter-spacing:-.6px}.sheet .weekday{font-size:12px}.sheet .arrow{font-size:20px}
+ .sheet .field-name{font-size:15px}.sheet .shift{font-size:13px}
+ .sheet .evidence{display:block}.sheet .pane{padding:0 0 12px}.sheet .pane+.pane{padding:12px 0 0;border-left:0;border-top:1px solid #e6e6df}
+ .sheet .reading,.sheet .technical .reading{margin:6px 0;font-size:16px}
+ .sheet .calendar{margin:13px 0 17px;padding:10px 0}.sheet .cell small{font-size:10px}.sheet .track b{min-width:23px;font-size:12px}.sheet .cell .track,.sheet .track b{height:23px}
+ .sheet .wide,.sheet .calendar .pad{display:none}
+}

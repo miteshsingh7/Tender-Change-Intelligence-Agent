@@ -1,0 +1,7 @@
+*
+!*.py
+!requirements*.txt
+!sheet.css
+!data/
+!.streamlit/
+.streamlit/secrets.toml

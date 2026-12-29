@@ -1,0 +1,1572 @@
+[
+  {
+    "event": "da983fe59bf5145edb2ecf30818c7720ac0cbcd39960daf0ebcf0fa0441e1ff7",
+    "tid": "TENDER/2026-27/393",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 11-12-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-12-11 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 17-12-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-12-17 15:00",
+      "index": 15
+    },
+    "title": "FTIR spectrophotometer with ATR",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27-393.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-12/Corrigendum%20-%20I_TENDER_2026-27_393.pdf"
+  },
+  {
+    "event": "e2ea42589d0dba3b19e525fdfc1a095feac2d7b9c7071ee86fb93cbc7788fde8",
+    "tid": "TENDER/2026-27/341",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 09-12-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-12-09 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 16-12-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-12-16 15:00",
+      "index": 16
+    },
+    "title": "Acoustic emission sensor system",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27-341.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-12/Corrigendum-I_TENDER_2026-27_341.pdf"
+  },
+  {
+    "event": "180fa362131d6e9a971c90b412931c9aaa72848ddb61ecf867245bed03b72e8b",
+    "tid": "17/IITPKD/EWD/2026-27/357",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of closing 07-12-2026, 11:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-12-07 11:00",
+      "index": 16
+    },
+    "new": {
+      "text": "Date / Time of closing 11-12-2026 11:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-12-11 11:00",
+      "index": 10
+    },
+    "title": "Campus horticulture maintenance",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/357_Hort%20tender_Final.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-12/CORRIGENDUM-357%20%281%29.pdf"
+  },
+  {
+    "event": "10bf577afc470780844e8b69f4108395327b7108815970f801e280f24e2e50c7",
+    "tid": "17/IITPKD/EWD/2026-27/357",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical cum Eligibility Bids 07-12-2026, 11:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-12-07 11:30",
+      "index": 18
+    },
+    "new": {
+      "text": "Opening of Cover One 11-12-2026 11:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-12-11 11:30",
+      "index": 13
+    },
+    "title": "Campus horticulture maintenance",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/357_Hort%20tender_Final.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-12/CORRIGENDUM-357%20%281%29.pdf"
+  },
+  {
+    "event": "c74ae506cb9afcb460d4db000f84e4807814178036fa66df946fb8ded446c1df",
+    "tid": "TENDER/2026-27/333",
+    "field": "Beam size",
+    "old": {
+      "text": "\u2022 Cu beam intensity at the sample: \u22657 \u00d7 1010 ph/(s\u00b7mmZ), \u2264100 \u00b5m beam size,",
+      "page": 8,
+      "field": "Beam size",
+      "value": "\u2022 Cu beam intensity at the sample: \u22657 \u00d7 1010 ph/(s\u00b7mmZ), \u2264100 \u00b5m beam size,",
+      "index": 492
+    },
+    "new": {
+      "text": "\u2022 Cu beam intensity at the sample: \u22657 \u00d7 10 10 ph/ (s\u00b7mm\u00b2) or better, beam size around 110 \u03bcm or better , divergence \u226414 mrad.",
+      "page": 2,
+      "field": "Beam size",
+      "value": "\u2022 Cu beam intensity at the sample: \u22657 \u00d7 10 10 ph/ (s\u00b7mm\u00b2) or better, beam size around 110 \u03bcm or better , divergence \u226414 mrad.",
+      "index": 88
+    },
+    "title": "Single-crystal X-ray diffractometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27_333.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-11/Corrigendum-I%20-%20TENDER_2026-27_333.pdf"
+  },
+  {
+    "event": "4c1896b6cdf043c4c5db92e7d34c45900cb64c589032e1972bcb76de058bf1a1",
+    "tid": "TENDER/2026-27/333",
+    "field": "Beam size",
+    "old": {
+      "text": "\u2022 Mo beam intensity at the sample: \u22653 \u00d7 109 ph/(s\u00b7mmZ), \u2264100 \u00b5m beam size,",
+      "page": 8,
+      "field": "Beam size",
+      "value": "\u2022 Mo beam intensity at the sample: \u22653 \u00d7 109 ph/(s\u00b7mmZ), \u2264100 \u00b5m beam size,",
+      "index": 494
+    },
+    "new": {
+      "text": "\u2022 Mo beam intensity at the sample: \u22653 \u00d7 10 9 ph/ (s\u00b7mm\u00b2) or better , beam size around 110 \u03bcm or better , divergence \u22645.0 mrad.",
+      "page": 2,
+      "field": "Beam size",
+      "value": "\u2022 Mo beam intensity at the sample: \u22653 \u00d7 10 9 ph/ (s\u00b7mm\u00b2) or better , beam size around 110 \u03bcm or better , divergence \u22645.0 mrad.",
+      "index": 89
+    },
+    "title": "Single-crystal X-ray diffractometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27_333.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-11/Corrigendum-I%20-%20TENDER_2026-27_333.pdf"
+  },
+  {
+    "event": "948306e3c634fd2eee7c6ff52e433a208f6aa67a8e67dcc3291281a16ba15d08",
+    "tid": "TENDER/2026-27/333",
+    "field": "Quantity",
+    "old": {
+      "field": "Quantity",
+      "page": null,
+      "index": null,
+      "value": "",
+      "text": ""
+    },
+    "new": {
+      "text": "\u2022 Lindemann tubes (needed for mounting unstable crystals with mother liquor) of different diameters (0.2 mm, 0.3mm, 0.5 mm) of qty. 2 boxes .",
+      "page": 5,
+      "field": "Quantity",
+      "value": "\u2022 Lindemann tubes (needed for mounting unstable crystals with mother liquor) of different diameters (0.2 mm, 0.3mm, 0.5 mm) of qty. 2 boxes .",
+      "index": 284
+    },
+    "ambiguous": true,
+    "warnings": [
+      "No matching clause was found in the original. Check whether this is a new requirement."
+    ],
+    "title": "Single-crystal X-ray diffractometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27_333.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-11/Corrigendum-I%20-%20TENDER_2026-27_333.pdf"
+  },
+  {
+    "event": "ead981e88331b94d6acb8172c3743af203b3ca2297ae72cb03cb6c6fe794b070",
+    "tid": "TENDER/2026-27/333",
+    "field": "Warranty",
+    "old": {
+      "text": "Minimum 5 - year comprehensive warranty on full system (including system, Cryo,",
+      "page": 10,
+      "field": "Warranty",
+      "value": "Minimum 5 - year comprehensive warranty on full system (including system, Cryo,",
+      "index": 624
+    },
+    "new": {
+      "text": "supplied against this PO). The warranty shall cover all parts, spare parts, labour, maintenance, and service at no additional cost during the warranty period.",
+      "page": 5,
+      "field": "Warranty",
+      "value": "supplied against this PO). The warranty shall cover all parts, spare parts, labour, maintenance, and service at no additional cost during the warranty period.",
+      "index": 325
+    },
+    "title": "Single-crystal X-ray diffractometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27_333.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-11/Corrigendum-I%20-%20TENDER_2026-27_333.pdf"
+  },
+  {
+    "event": "54b969b74cd9f9298317e17d288f15931f8a6c166cb0cdf73deef900f9577241",
+    "tid": "TENDER/2026-27/333",
+    "field": "Warranty",
+    "old": {
+      "text": "warranty period will be twice the excess down time period.",
+      "page": 5,
+      "field": "Warranty",
+      "value": "warranty period will be twice the excess down time period.",
+      "index": 298
+    },
+    "new": {
+      "text": "\u2022 If the instrument remains non- operational for more than two weeks due to reasons attributable to the supplier or lack of service support, the warranty period shall be extended by an equivalent duration, without",
+      "page": 5,
+      "field": "Warranty",
+      "value": "\u2022 If the instrument remains non- operational for more than two weeks due to reasons attributable to the supplier or lack of service support, the warranty period shall be extended by an equivalent duration, without",
+      "index": 326
+    },
+    "title": "Single-crystal X-ray diffractometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27_333.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-11/Corrigendum-I%20-%20TENDER_2026-27_333.pdf"
+  },
+  {
+    "event": "c1f59316f33e912c7b2ec6235dce1b6b7a64748364a2dc724ad5f122ab316577",
+    "tid": "TENDER/2026-27/PRJ_015",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 17-11-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-11-17 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 25-11-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-11-25 15:00",
+      "index": 16
+    },
+    "title": "EMI and susceptibility testing facility",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-11/TENDER_DOCUMENT_2026-27_PRJ_015.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-11/Corrigendum-I_TENDER_2026-27_PRJ_015.pdf"
+  },
+  {
+    "event": "204b101ae2894c97b83585cfc59daeb51557bf2e584ff0e91e204b8e0309286a",
+    "tid": "TENDER/2026-27/222",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 27-10-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-10-27 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 04-11-2026, 15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-11-04 15:00",
+      "index": 15
+    },
+    "title": "48-port PoE+ network switch",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-10/TENDER_DOCUMENT.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-10/CORRIGENDUM-I-Signed.pdf"
+  },
+  {
+    "event": "034a9d8ad97fead9b419c5079283435b0cb29e0f514eedc7a8b42a71704678dd",
+    "tid": "IITPKD/SS/MITRA/2026-27/001",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/ Time of Closing: 07-10-2026, 1500 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-10-07 15:00",
+      "index": 4
+    },
+    "new": {
+      "text": "the reference have been extended till 09-10-2026, 12.30 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-10-09 12:30",
+      "index": 14
+    },
+    "title": "Online counselling services",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-09/EOI-3.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-10/CORRIGENDUM-I%20%281%29.pdf"
+  },
+  {
+    "event": "b2401f015e914a60d02d91bf2c39f765d65bd1ab88239751d3b0516ebc11534f",
+    "tid": "17/IITPKD/EWD/2026-27/109",
+    "field": "Submission deadline",
+    "old": {
+      "text": "closing 27-07-2026, 1100 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-27 11:00",
+      "index": 20
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 03-08-2026, 11:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-08-03 11:00",
+      "index": 12
+    },
+    "title": "Chemistry lab gas pipeline",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-07/Tender%20document%20gas%20pipeline.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum_Gas%20Pipeline%20%281%29.pdf"
+  },
+  {
+    "event": "9ed7efe113898db9c3d2bb9e1d2fb13fa10b700922507d950748ed3ad3f9d61b",
+    "tid": "17/IITPKD/EWD/2026-27/109",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical cum Eligibility Bids 27-07-2026,1130 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-27 11:30",
+      "index": 22
+    },
+    "new": {
+      "text": "Cover one Opening Date & Time 03-08-2026, 11:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-08-03 11:30",
+      "index": 13
+    },
+    "title": "Chemistry lab gas pipeline",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-07/Tender%20document%20gas%20pipeline.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum_Gas%20Pipeline%20%281%29.pdf"
+  },
+  {
+    "event": "06cb6788803c2337523c2ce49cebd40a6f83401db306ad38ba3043683975f4ed",
+    "tid": "TENDER/2026-27/PRJ_003",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 20-07-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-20 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 27-07-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-27 15:00",
+      "index": 15
+    },
+    "title": "Laser Doppler vibrometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-06/TENDER_DOCUMENT_2026-27_PRJ_003.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum-I_TENDER_2026-27_PRJ_003.pdf"
+  },
+  {
+    "event": "7b246cb06d612459d17a5dbdd7606cb1da460787ca49a3c56158955dfd814d59",
+    "tid": "TENDER/2026-27/019",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 12-07-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-12 15:00",
+      "index": 10
+    },
+    "new": {
+      "text": "Date/Time of Closing: 21-07-2026,15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-21 15:00",
+      "index": 10
+    },
+    "title": "High-speed cameras",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-06/TENDER%20DOCUMENT.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum%20I%20019.pdf"
+  },
+  {
+    "event": "89648dd13e7aa3a4152f8815c5a40ccf83baf816f825bfa24d135f4dc749ba1b",
+    "tid": "TENDER/2026-27/019",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical Bids 12-07-2026, 15:15 hours",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-12 15:15",
+      "index": 33
+    },
+    "new": {
+      "text": "Opening of Technical Bids 12-07-2026, 15. 15 hours 21-07-2026,15.15 hours",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-21 15:15",
+      "index": 26
+    },
+    "title": "High-speed cameras",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-06/TENDER%20DOCUMENT.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum%20I%20019.pdf"
+  },
+  {
+    "event": "1a816a69af0fe0a7f6e48efee99e453f68664d642370575a1c80b5c22dd6940f",
+    "tid": "TENDER/2026-27/018",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 12-06-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-06-12 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 21-06-2026, 15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-06-21 15:00",
+      "index": 15
+    },
+    "title": "Infrared strobe and power supply",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-05/SIGNED%20TENDER_DOCUMENT_018.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-06/Corrigendum%20I.pdf"
+  },
+  {
+    "event": "3b437150967cb32384ebfdef2bfcd2bf874374e620c8fa944a71f6cc1575c8a3",
+    "tid": "17/IITPKD/EWD/2026-27/153",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of closing 20-07-2026, 1100 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-20 11:00",
+      "index": 14
+    },
+    "new": {
+      "text": "Date of closing of NIT 21-07-2026, 1100 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-21 11:00",
+      "index": 19
+    },
+    "title": "Bus duct and wiring upgrades",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-07/NIT%20Tender.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum%20Single%20Loop.pdf"
+  },
+  {
+    "event": "9c22526c2aab89d7f531d0b6830d1a22ddffa487f1be51ac0b3ed6e0740b8a48",
+    "tid": "17/IITPKD/EWD/2026-27/153",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Bids 20-07-2026, 1130 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-20 11:30",
+      "index": 16
+    },
+    "new": {
+      "text": "Date of Opening of Eligibility Bid (Cover 1) 21-07-2026, 1130 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-21 11:30",
+      "index": 22
+    },
+    "title": "Bus duct and wiring upgrades",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-07/NIT%20Tender.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Corrigendum%20Single%20Loop.pdf"
+  },
+  {
+    "event": "ceb19a9d47c9ad47f0d505054fa24dcc325809ffb65701f39d26cadcbd29fe5d",
+    "tid": "17/IITPKD/EWD/2026-27/136",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of closing 16-07-2026, 1100 HRS",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-16 11:00",
+      "index": 13
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 20-07-2026, 11:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-07-20 11:00",
+      "index": 11
+    },
+    "title": "PMA building electrical works",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-07/NIT%20PMA.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Copy%20of%20CORRIGENDUM-%20I%20%281%29.pdf"
+  },
+  {
+    "event": "680b74d36a6ee98e31578fab3404d9054d079b2e1b2a1d2a276ea45206c66a9e",
+    "tid": "17/IITPKD/EWD/2026-27/136",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Bids 16-07-2026, 1130 HRS",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-16 11:30",
+      "index": 15
+    },
+    "new": {
+      "text": "Cover one Opening Date & Time 20-07-2026, 11:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2026-07-20 11:30",
+      "index": 12
+    },
+    "title": "PMA building electrical works",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-07/NIT%20PMA.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-07/Copy%20of%20CORRIGENDUM-%20I%20%281%29.pdf"
+  },
+  {
+    "event": "4d4a0a18dda07e4f95605464b3b5f67f306734a15c568349c8fff9247bbd342b",
+    "tid": "TENDER/2025-26/642",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 27-04-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-04-27 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 05-05-2026, 15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-05-05 15:00",
+      "index": 15
+    },
+    "title": "Gym equipment",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-04/TENDER%20DOCUMENT.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-04/CorrigendumI.pdf"
+  },
+  {
+    "event": "3be7345599ce79b004f5d0cfd61241418611884841cde19934da8c774a77fae6",
+    "tid": "TENDER/2025-26/583",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 01-04-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-04-01 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 10-04-2026, 15.00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-04-10 15:00",
+      "index": 15
+    },
+    "title": "Q-TOF mass spectrometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-03/TENDER_DOCUMENT_2025-26_583.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-04/Corrigendum-I.pdf"
+  },
+  {
+    "event": "fb43b93147cba80dea9a544e863f0cfe61a97eb0cf9275f222aa39fd64b17998",
+    "tid": "TENDER/2025-26/668",
+    "field": "Order history",
+    "old": {
+      "text": "1) Should have implemented at least TWO ORDERS of GROUND PENETRATING RADAR AND GNSS during the previous TWO financial year (2023-24 & 2024-25) from Centrally Funded",
+      "page": 3,
+      "field": "Order history",
+      "value": "1) Should have implemented at least TWO ORDERS of GROUND PENETRATING RADAR AND GNSS during the previous TWO financial year (2023-24 & 2024-25) from Centrally Funded",
+      "index": 129
+    },
+    "new": {
+      "text": "(h) TWO ORDERS of GROUND PENETRATING RADAR during the TWO financial years (2024-25 & 2025-26)",
+      "page": 1,
+      "field": "Order history",
+      "value": "(h) TWO ORDERS of GROUND PENETRATING RADAR during the TWO financial years (2024-25 & 2025-26)",
+      "index": 33
+    },
+    "title": "Ground penetrating radar",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-03/TENDER_DOCUMENT_TENDER-2025-26-668.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-03/UPDATED%20CORRIGENDUM%201.pdf"
+  },
+  {
+    "event": "13fb2f4089e030f8fc3c88a41c69ee84467fb1c92d7493ecd98a17c7098ce7fe",
+    "tid": "TENDER/2025-26/459",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 18-03-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-03-18 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 27-03-2026, 15.00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-03-27 15:00",
+      "index": 15
+    },
+    "title": "CNC fibre laser cutter",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER_DOCUMENT_2025-26_459.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-03/Corrigendum-I_TENDER_2025-26_459.pdf"
+  },
+  {
+    "event": "52cfbf513ff1d3337185c5058b41619f3958d13c834b0e16d06b0d25806303a6",
+    "tid": "TENDER/2025-26/543",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 06-03-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-03-06 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 16-03-2026, 15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-03-16 15:00",
+      "index": 15
+    },
+    "title": "Data acquisition controller",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/01_TENDER_DOCUMENT_2025-26_543.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-03/Corrigendum-I.pdf"
+  },
+  {
+    "event": "fab4f458457c797ceff4db902d92c2ffc2391d8a01d5bfe8459397cb2581f86b",
+    "tid": "TENDER/2025-26/391-GTE",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 18-02-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-18 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "reference have been extended till 23-02-2026, 11.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-23 11:00",
+      "index": 16
+    },
+    "title": "Flow cytometry facility",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/SIGNED%20TENDER%20DOCUMENT%20391%20GTE.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/CorrigendumI_0.pdf"
+  },
+  {
+    "event": "029f3772fb5cb9153133800dd5c1ce80466b1754f1343e134dcd9e72d69c0bb0",
+    "tid": "TENDER/2025-26/434",
+    "field": "Cooling capacity",
+    "old": {
+      "text": "a. Second stage: 1.5 W at 4K, First",
+      "page": 10,
+      "field": "Cooling capacity",
+      "value": "a. Second stage: 1.5 W at 4K, First",
+      "index": 678
+    },
+    "new": {
+      "text": "Second stage: 1.25 W or better at 4.2 K, First stage: \u2248 50W at",
+      "page": 1,
+      "field": "Cooling capacity",
+      "value": "Second stage: 1.25 W or better at 4.2 K, First stage: \u2248 50W at",
+      "index": 53
+    },
+    "title": "Cryogenic contact conductance rig",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER_DOCUMENT_2025-26_434.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/Corrigendum-I%20-%20TENDER_2025-26_434.pdf"
+  },
+  {
+    "event": "adcb8753c99d756064eb5a491e0b0b39522d7b75f40fbfed709f97b5d300af55",
+    "tid": "TENDER/2025-26/434",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 24-02-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-24 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "been extended until 05-03-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-03-05 15:00",
+      "index": 62
+    },
+    "title": "Cryogenic contact conductance rig",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER_DOCUMENT_2025-26_434.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/Corrigendum-I%20-%20TENDER_2025-26_434.pdf"
+  },
+  {
+    "event": "81519d75a10dc27a344ac90dadc549c1713fd88ea641aff3ba22d9fcb6e88ea6",
+    "tid": "TENDER/2025-26/445",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 17-02-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-17 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 24-02-2026, 15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-24 15:00",
+      "index": 15
+    },
+    "title": "Atomic force microscope",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER%20DOCUMENT%20445.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/Corrigendum1.pdf"
+  },
+  {
+    "event": "9bafa9277fb76a0b2b28a485ec061f8cc15793a95790c6d3a4891965d254b68e",
+    "tid": "TENDER/2025-26/509",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 20-02-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-20 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "Date/Time of Closing: 20-02-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-02-20 15:00",
+      "index": 10
+    },
+    "ambiguous": true,
+    "warnings": [
+      "The date moves back more than six months. Check the year in both documents."
+    ],
+    "title": "Desktop and all-in-one computers",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER_DOCUMENT_2025-26_509.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/Corrigendum-I%20-%20TENDER_2025-26_509.pdf"
+  },
+  {
+    "event": "a41aee5b69582d36f088544469f00bbc51837fe3f74e8984f31a495a42948da3",
+    "tid": "TENDER/2025-26/509",
+    "field": "Quantity",
+    "old": {
+      "text": "Quantity: 205",
+      "page": 8,
+      "field": "Quantity",
+      "value": "Quantity: 205",
+      "index": 486
+    },
+    "new": {
+      "text": "Quanytit: 209",
+      "page": 1,
+      "field": "Quantity",
+      "value": "Quanytit: 209",
+      "index": 24
+    },
+    "title": "Desktop and all-in-one computers",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER_DOCUMENT_2025-26_509.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/Corrigendum-I%20-%20TENDER_2025-26_509.pdf"
+  },
+  {
+    "event": "e753a0c5ccb95c0f23185bd5f4c9db8c24ed2e7c80a1ac832d917ec4743d647b",
+    "tid": "TENDER/2025-26/509",
+    "field": "Quantity",
+    "old": {
+      "text": "Quantity: 185",
+      "page": 10,
+      "field": "Quantity",
+      "value": "Quantity: 185",
+      "index": 591
+    },
+    "new": {
+      "text": "Quantity: 190",
+      "page": 2,
+      "field": "Quantity",
+      "value": "Quantity: 190",
+      "index": 87
+    },
+    "title": "Desktop and all-in-one computers",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-02/TENDER_DOCUMENT_2025-26_509.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-02/Corrigendum-I%20-%20TENDER_2025-26_509.pdf"
+  },
+  {
+    "event": "60ca854108ef180e17d1e2242ad76f70495d46e43f049ad8d30739163bc200dd",
+    "tid": "TENDER/2025-26/460",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 29-01-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-01-29 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 04-02-2026 at 15.00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-02-04 15:00",
+      "index": 14
+    },
+    "title": "Abaqus academic software",
+    "original": "https://iitpkd.ac.in/sites/default/files/2026-01/TENDER_DOCUMENT_2025-26_460.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-01/Corrigendum-I_TENDER_2025-26_460.pdf"
+  },
+  {
+    "event": "7813bb775dfc4814c5a5c5abcf730477a0b4e9db70fc76d1cb5ef84555ac91e3",
+    "tid": "TENDER/2025-26/394",
+    "field": "Calibration kit",
+    "old": {
+      "text": "2). W1 Cal KIT - Qty -1 (Vendor may provide one more kit on",
+      "page": 9,
+      "field": "Calibration kit",
+      "value": "2). W1 Cal KIT - Qty -1 (Vendor may provide one more kit on",
+      "index": 642
+    },
+    "new": {
+      "text": "2).WR10 Cal KIT - Qty -1",
+      "page": 1,
+      "field": "Calibration kit",
+      "value": "2).WR10 Cal KIT - Qty -1",
+      "index": 39
+    },
+    "title": "Vector network analyser",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-12/TENDER_DOCUMENT_2025-26_394_0.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-01/Corrigendum-I_TENDER_2025-26_394.pdf"
+  },
+  {
+    "event": "a682ee5f95e33679d2c4baea815a68561ec17d31330de2b888ad657f999296e1",
+    "tid": "TENDER/2025-26/394",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 14-01-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-01-14 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "have been extended until 20-01-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-01-20 15:00",
+      "index": 51
+    },
+    "title": "Vector network analyser",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-12/TENDER_DOCUMENT_2025-26_394_0.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-01/Corrigendum-I_TENDER_2025-26_394.pdf"
+  },
+  {
+    "event": "59673c9f31998f7aac70525e7de82a074f49891cd52263a531bbc6575ad896aa",
+    "tid": "TENDER/2025-26/372",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 05-01-2026, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-01-05 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 09-01-2026 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2026-01-09 15:00",
+      "index": 15
+    },
+    "title": "GPU server",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-12/TENDER_DOCUMENT_2025-26_372.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2026-01/Corrigendum-I_TENDER_2025-26_372.pdf"
+  },
+  {
+    "event": "3a3bd0c5fc4daa560a2d3373b7eb697d2a3cf4c721616eb4f6c3faaf57fe8eec",
+    "tid": "TENDER/2025-26/365",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 23-12-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-23 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 31-12-2025 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-31 15:00",
+      "index": 15
+    },
+    "title": "Rheometer and accessories",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-12/TENDER_DOCUMENT_2025-26_365.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-12/Corrigendum-I_TENDER_2025-26_365.pdf"
+  },
+  {
+    "event": "8f7514f8165bfe0f9febfab56f75fef95f73e977ce2ecb81c699a56bdd0d4100",
+    "tid": "TENDER/2025-26/358",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 18-12-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-18 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 31-12-2025, 17.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-31 17:00",
+      "index": 15
+    },
+    "title": "Three-phase relay testing",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-11/SIGNED%20TENDER%20DOCUMENT%20358.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-12/TENDER_2025-26_358%20%281%29.pdf"
+  },
+  {
+    "event": "1c3a38076d8bdb05330a57b66307da880ab1fb98bd6caeb5a836e1d86a1a48c0",
+    "tid": "TENDER/2025-26/353",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 19-12-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-19 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "reference have been extended until 29-12-2025 at 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-29 15:00",
+      "index": 15
+    },
+    "title": "Magneto-optical Kerr effect station",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-11/TENDER_DOCUMENT_2025-26_353.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-12/CORRIGENDUM-I_TENDER_2025-26_353.pdf"
+  },
+  {
+    "event": "fa02102425f0362c2b9e0d079710e469aee78e2ff1cf6f9c93a51aebd69dfe21",
+    "tid": "TENDER/2025-26/181",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 24-11-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-11-24 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 18-12-2025, 17.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-12-18 17:00",
+      "index": 15
+    },
+    "title": "Radar and GNSS equipment",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-10/Tender%20Document%20181.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-12/Corrigendum%20-%20I%20_%20TENDER-2025-26-181.pdf"
+  },
+  {
+    "event": "1f72a720016847e6790a9272ece9292b92e8d7da8b7c3761097e476e2b3bf261",
+    "tid": "17/IITPKD/EWD/CIVIL/2025-26/184",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of closing 16-10-2025, 11:00 Hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-10-16 11:00",
+      "index": 22
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 23-10-2025, 11:00 Hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-10-23 11:00",
+      "index": 12
+    },
+    "title": "Sahyadri laboratory furniture",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-09/Tender%20document_%20%281%29.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-10/CORRIGENDUM-1%20%281%29.pdf"
+  },
+  {
+    "event": "4c23bd85c5241d5364203d038363645882b59a4e4f3c54f35942d11210dbac9b",
+    "tid": "17/IITPKD/EWD/CIVIL/2025-26/184",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Eligibility cum technical Bids 16-10-2025, 11:30 Hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-10-16 11:30",
+      "index": 24
+    },
+    "new": {
+      "text": "Date/Time of Opening of Cover 1 23-10-2025, 11:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-10-23 11:30",
+      "index": 14
+    },
+    "title": "Sahyadri laboratory furniture",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-09/Tender%20document_%20%281%29.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-10/CORRIGENDUM-1%20%281%29.pdf"
+  },
+  {
+    "event": "0b17f6b1824a28bb17fa968f0389ff404608d494ed0a12b2b29f1218359bf72d",
+    "tid": "TENDER/2025-26/089",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 15-09-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-15 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "cited in the reference have been extended till 25-09-2025, 17:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-25 17:00",
+      "index": 15
+    },
+    "title": "UV-visible spectrophotometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/TENDER_DOCUMENT_089%20SIGNED.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/CORRIGENDUM%201%20TENDER_2025-26_089.pdf"
+  },
+  {
+    "event": "6bf7b16bd16fc163856c39e49a69441d0815494d8e1bb30d4cde1ecdba7f03f3",
+    "tid": "TENDER/2023-24/215",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 15-09-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-15 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "Last Date/Time for submission of the Bids 15-09-2025, 15:00 hours 22-09-2025, 17:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-22 17:00",
+      "index": 19
+    },
+    "title": "Spectroscopic ellipsometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/TENDER_DOCUMENT_215%20SIGNED.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/CORRIGENDUM%201%20TENDER_2023-24_215.pdf"
+  },
+  {
+    "event": "15bcd9dc6689e2a2f887127a10f99a8a2d26dbc72ca323cac7e9e31486cb052d",
+    "tid": "TENDER/2023-24/215",
+    "field": "Detector",
+    "old": {
+      "text": "Should have built in 4 quadrant alignment detector",
+      "page": 9,
+      "field": "Detector",
+      "value": "Should have built in 4 quadrant alignment detector",
+      "index": 533
+    },
+    "new": {
+      "text": "Should have built in 4 quadrant alignment detector or equivalent",
+      "page": 1,
+      "field": "Detector",
+      "value": "Should have built in 4 quadrant alignment detector or equivalent",
+      "index": 27
+    },
+    "title": "Spectroscopic ellipsometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/TENDER_DOCUMENT_215%20SIGNED.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/CORRIGENDUM%201%20TENDER_2023-24_215.pdf"
+  },
+  {
+    "event": "61daa2422e6021e82e665a66740402a8bd9c74810fcadd864a6d2f0343f8bc32",
+    "tid": "17/IITPKD/EWD/2025-26/175",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of Closing 15-09-2025, 1100 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-15 11:00",
+      "index": 16
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 22-09-2025, 11:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-22 11:00",
+      "index": 16
+    },
+    "title": "Acoustic partitions",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-09/175_Light%20weight%20partition%20D03_Faculty%20Cabin%20Space%20%281%29.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/Corrigendum%20-%20175-02.pdf"
+  },
+  {
+    "event": "2a12f5db7b0354a7b0b34aa3181b5d81ab633c99ebe7f61398adc6143e979873",
+    "tid": "17/IITPKD/EWD/2025-26/175",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical cum Eligibility Bids 15-09-2025, 1130 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-09-15 11:30",
+      "index": 18
+    },
+    "new": {
+      "text": "Date/Time of Opening of Cover 1 22-09-2025, 11:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-09-22 11:30",
+      "index": 19
+    },
+    "title": "Acoustic partitions",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-09/175_Light%20weight%20partition%20D03_Faculty%20Cabin%20Space%20%281%29.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/Corrigendum%20-%20175-02.pdf"
+  },
+  {
+    "event": "b6ee0a38e162d970e07cc65d900681ad70f23ae2ad44254fb97732bea68b66ce",
+    "tid": "TENDER/2025-26/148",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 09-09-2025, 15:00 HRS",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-09 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "Last Date/Time for submission of the manual Bids 09-09-2025, 15:00 hours 16-09-2025, 15:00",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-16 15:00",
+      "index": 19
+    },
+    "title": "Employee medical insurance",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/SIGNED%20TENDER%20DOC%20FOR%20CUSTOM%20MADE%20MEDICAL%20INSURANCE%202025%2026%20148.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/Corrigendum-I_TENDER_2025-26_148.pdf"
+  },
+  {
+    "event": "05a5d4b10b5cf076626dad37c264d8676172eba15236ccb6cd9809b7c770d29d",
+    "tid": "TENDER/2025-26/148",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical Bids 09-09-2025, 15:30 HRS",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-09-09 15:30",
+      "index": 24
+    },
+    "new": {
+      "text": "Opening of Technical Bids 09-09-2025, 15:30 HRS 16-09-2025, 15:30",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-09-16 15:30",
+      "index": 22
+    },
+    "title": "Employee medical insurance",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/SIGNED%20TENDER%20DOC%20FOR%20CUSTOM%20MADE%20MEDICAL%20INSURANCE%202025%2026%20148.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/Corrigendum-I_TENDER_2025-26_148.pdf"
+  },
+  {
+    "event": "1a75dffcf60752f5ade2ae490cce73381ab6e074bbd5c9e8d59a02bc445e8d26",
+    "tid": "TENDER/2025-26/148",
+    "field": "Bid security",
+    "old": {
+      "text": "The bidder shall furnish, as part of the bid, an EMD (Earnest Money Deposit) for Rs.1,25,000/- (Rupees One Lakh",
+      "page": 11,
+      "field": "Bid security",
+      "value": "The bidder shall furnish, as part of the bid, an EMD (Earnest Money Deposit) for Rs.1,25,000/- (Rupees One Lakh",
+      "index": 471
+    },
+    "new": {
+      "text": "The Earnest Money Deposit (EMD) stands waived off and is not required to be submitted by the bidder.",
+      "page": 1,
+      "field": "Bid security",
+      "value": "The Earnest Money Deposit (EMD) stands waived off and is not required to be submitted by the bidder.",
+      "index": 54
+    },
+    "title": "Employee medical insurance",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/SIGNED%20TENDER%20DOC%20FOR%20CUSTOM%20MADE%20MEDICAL%20INSURANCE%202025%2026%20148.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/Corrigendum-I_TENDER_2025-26_148.pdf"
+  },
+  {
+    "event": "71167fc09cc79ec49cb2121916b2a5612d933ca7d30bbb5656ec400bf00b332f",
+    "tid": "TENDER/2025-26/PRJ_004",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 12-09-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-12 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "the reference has been extended until 13-09-2025, 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-09-13 15:00",
+      "index": 16
+    },
+    "title": "Electromagnetic testing facility",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-08/TENDER_DOCUMENT_2025-26_PRJ_004.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-09/Corrigendum-I_TENDER_2025-26_PRJ_004.pdf"
+  },
+  {
+    "event": "6b6334baf93e94ebae55abfe5323e417d39bad0a72a1c38ffc107a61bfbcff87",
+    "tid": "17/IITPKD/EWD/2025-26/053",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of Closing 12-06-2025, 1500 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-06-12 15:00",
+      "index": 16
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 20-06-2025, 15:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-06-20 15:00",
+      "index": 11
+    },
+    "title": "Football ground tensile roof",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-06/17_IITPKD_EWD_2025-26_053.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-06/Corrigendum%20053%20%281%29.pdf"
+  },
+  {
+    "event": "896714ad56ca9b874dbedd5508c81cca70ced2a67c2d475842cc69feec9fa381",
+    "tid": "17/IITPKD/EWD/2025-26/053",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical cum Eligibility Bids 12-06-2025, 1530 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-06-12 15:30",
+      "index": 18
+    },
+    "new": {
+      "text": "Date/Time of Opening of Cover 1 20-06-2025, 15:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-06-20 15:30",
+      "index": 13
+    },
+    "title": "Football ground tensile roof",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-06/17_IITPKD_EWD_2025-26_053.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-06/Corrigendum%20053%20%281%29.pdf"
+  },
+  {
+    "event": "570e4c19d8de3a1e0235585c10e020ed30c964aa3ad63eecff75331ce7fe6117",
+    "tid": "17/IITPKD/EWD/2025-26/054",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of Closing 12-06-2025, 1500 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-06-12 15:00",
+      "index": 16
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 20-06-2025, 15:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-06-20 15:00",
+      "index": 11
+    },
+    "title": "Coffee shop platform and roof foundation",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-06/17_IITPKD_EWD_2025-26_054.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-06/Corrigendum%20054%20%281%29.pdf"
+  },
+  {
+    "event": "400a161c22eb40796d2336f93c7adf86950e92922d73abc4e16e30304ac58989",
+    "tid": "17/IITPKD/EWD/2025-26/054",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical cum Eligibility Bids 12-06-2025, 1530 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-06-12 15:30",
+      "index": 18
+    },
+    "new": {
+      "text": "Date/Time of Opening of Cover 1 20-06-2025, 15:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-06-20 15:30",
+      "index": 13
+    },
+    "title": "Coffee shop platform and roof foundation",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-06/17_IITPKD_EWD_2025-26_054.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-06/Corrigendum%20054%20%281%29.pdf"
+  },
+  {
+    "event": "cbfe0818ceb7a7eeac49bd638a5305348f1e4a3edc93df18e23985944d6269b9",
+    "tid": "17/IITPKD/EWD/2025-26/068",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date / Time of Closing 10-06-2025, 1500 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-06-10 15:00",
+      "index": 16
+    },
+    "new": {
+      "text": "Date/Time of Closing of tender: 17-06-2025, 15:00 hrs",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-06-17 15:00",
+      "index": 11
+    },
+    "title": "Hostel bicycle stands",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-05/Tender%20068%202025-26.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-06/Corrigendum_068_01%20%281%29.pdf"
+  },
+  {
+    "event": "b485487a3c59f3303f7334cf0fcc1179106307c3dc2198cb8a8e936c486aa134",
+    "tid": "17/IITPKD/EWD/2025-26/068",
+    "field": "Bid opening",
+    "old": {
+      "text": "Opening of Technical cum Eligibility Bids 10-06-2025, 1530 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-06-10 15:30",
+      "index": 18
+    },
+    "new": {
+      "text": "Date/Time of Opening of Cover 1 17-06-2025, 15:30 hrs",
+      "page": 1,
+      "field": "Bid opening",
+      "value": "2025-06-17 15:30",
+      "index": 13
+    },
+    "title": "Hostel bicycle stands",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-05/Tender%20068%202025-26.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-06/Corrigendum_068_01%20%281%29.pdf"
+  },
+  {
+    "event": "75a62cfb04af9567203322d44b3e6d81ad7126bea105984e36e237a09bf11a57",
+    "tid": "TENDER/2024-25/540",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 18-03-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-03-18 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 25-03-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-03-25 15:00",
+      "index": 15
+    },
+    "title": "Storage server",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-02/SIGNED%20TENDER_DOCUMENT_540.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-03/CORRIGENDUM2.pdf"
+  },
+  {
+    "event": "cd8a0f5452c027378e3e586853ca482a7aae36dce0c5c72b23874b06163e1c43",
+    "tid": "TENDER/2024-25/462",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 15-02-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-02-15 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 27-02-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-02-27 15:00",
+      "index": 16
+    },
+    "title": "Road material testing equipment",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-01/TENDER_DOCUMENT_462.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-02/Corrigendum-I.pdf"
+  },
+  {
+    "event": "05221afbcbdf92489c4f2a3e37b37805a5ea877ad2e44ce873e76b77d54e793a",
+    "tid": "TENDER/2024-25/PRJ_022",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 23-01-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-01-23 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "the reference have been extended till 03-02-2025, 15.00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-02-03 15:00",
+      "index": 15
+    },
+    "title": "DC exciter and slip table",
+    "original": "https://iitpkd.ac.in/sites/default/files/2025-01/TENDER_DOCUMENT_2024-25_PRJ_022.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-01/CORRIGENDUM-I_TENDER_2024-25_PRJ_022.pdf"
+  },
+  {
+    "event": "48e68dded82d268ee5ed59a7fa26f7492db497c1beee35f5f2ed05ba9cfc101c",
+    "tid": "TENDER/2024-25/351",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 22-01-2025, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-01-22 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 30-01-2025,15.00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2025-01-30 15:00",
+      "index": 15
+    },
+    "title": "GNSS and handheld GIS equipment",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-12/TENDER_DOCUMENT_351%20Signed.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2025-01/Corrigendum-I.pdf"
+  },
+  {
+    "event": "884dd41b1ffc0c7a16faf58dbf55d5bf16c2b5bb861a0d24fd761fd189b0a0aa",
+    "tid": "TENDER/2024-25/229",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 16-10-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-10-16 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "the reference have been extended till 23-10-2024, 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-10-23 15:00",
+      "index": 15
+    },
+    "title": "Polarising microscope",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-09/TENDER_DOCUMENT_2024-25_229.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-10/Corrigendum01_TENDER_2024-25_229.pdf"
+  },
+  {
+    "event": "69f54cf7ed04a4f838be61009dd84971a38aab0baf6adce27b20492d084dc418",
+    "tid": "TENDER/2024-25/136",
+    "field": "Measurement angles",
+    "old": {
+      "text": "Minimum 2 Measurement Angles between 10 to 90",
+      "page": 8,
+      "field": "Measurement angles",
+      "value": "Minimum 2 Measurement Angles between 10 to 90",
+      "index": 456
+    },
+    "new": {
+      "text": "Minimum 2 Measurement Angles between 10 to 175 Degrees.",
+      "page": 1,
+      "field": "Measurement angles",
+      "value": "Minimum 2 Measurement Angles between 10 to 175 Degrees.",
+      "index": 24
+    },
+    "title": "Nanoparticle and zeta potential analyser",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-09/TENDER_DOCUMENT_2024-25_136.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-09/Corrigendum%20-I.pdf"
+  },
+  {
+    "event": "076573f719f6b21c55d63289f585a8d79dadf6820a7ae6a7e3f83dad949e500b",
+    "tid": "TENDER/2024-25/148",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 17-09-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-09-17 15:00",
+      "index": 8
+    },
+    "new": {
+      "text": "the reference have been extended till 20-09-2024, 15:00 hours.",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-09-20 15:00",
+      "index": 15
+    },
+    "title": "Multichannel data acquisition",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-09/TENDER_DOCUMENT_2024-25_148.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-09/TENDER_2024-25_148.pdf"
+  },
+  {
+    "event": "57ffb03195aebe6f799a6e6b9d240b62df678ab8437838be9823b38dcb280c4a",
+    "tid": "TENDER/2024-25/PRJ_011",
+    "field": "Supplier eligibility",
+    "old": {
+      "text": "1. The bidder should be a Class-I / Class-II Local Supplier meeting the requirement as per the Order",
+      "page": 1,
+      "field": "Supplier eligibility",
+      "value": "1. The bidder should be a Class-I / Class-II Local Supplier meeting the requirement as per the Order",
+      "index": 43
+    },
+    "new": {
+      "text": "Deleted",
+      "page": 1,
+      "field": "Supplier eligibility",
+      "value": "Deleted",
+      "index": 35
+    },
+    "title": "Temperature-controlled UV spectrometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-08/TENDER_DOCUMENT_PRJ_011.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-09/Corrigendum_0.pdf"
+  },
+  {
+    "event": "c265590d0548e721a4a5dc9983e73ea49485ca8a2866a339a7caf1bf24b9ad42",
+    "tid": "GTE/2024-25/055",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 22-08-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-08-22 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 05-09-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-09-05 15:00",
+      "index": 15
+    },
+    "title": "500 MHz NMR spectrometer",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-07/TENDER_DOCUMENT_055.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-08/GTE_2024-25_055%20%281%29_0.pdf"
+  },
+  {
+    "event": "ce0ba42c11214e45b6fecb2cc0274877e7f032b78f50fb500b396af348191ba9",
+    "tid": "TENDER/2024-25/094",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 22-08-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-08-22 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 30-08-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-08-30 15:00",
+      "index": 15
+    },
+    "title": "Workstations",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-07/TENDER_DOCUMENT_094.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-08/TENDER_2024-25_094%20%281%29.pdf"
+  },
+  {
+    "event": "c35a726384f4b779ba936f301a3e7e5f712836ac0dd9326bd1ea0cedeb104428",
+    "tid": "TENDER/2024-25/PRJ_009",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 16-08-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-08-16 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 27-08-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-08-27 15:00",
+      "index": 15
+    },
+    "title": "Hydrogenation reactor",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-07/TENDER_DOCUMENT_PRJ-009.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-08/TENDER_2024-25_PRJ_009%20%281%29.pdf"
+  },
+  {
+    "event": "1db2d21410ebeeda90ce56a97fc0664907c2306095940bbbe18a25ab650efed7",
+    "tid": "TENDER/2024-25/PRJ_003",
+    "field": "Submission deadline",
+    "old": {
+      "text": "Date/Time of Closing: 24-05-2024, 15:00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-05-24 15:00",
+      "index": 9
+    },
+    "new": {
+      "text": "the reference have been extended till 04-06-2024, 10: 00 hours",
+      "page": 1,
+      "field": "Submission deadline",
+      "value": "2024-06-04 10:00",
+      "index": 15
+    },
+    "title": "Computer procurement",
+    "original": "https://iitpkd.ac.in/sites/default/files/2024-05/TENDER_DOCUMENT.pdf",
+    "amendment": "https://iitpkd.ac.in/sites/default/files/2024-05/TENDER_2024-25_PRJ_003%20%281%29.pdf"
+  }
+]

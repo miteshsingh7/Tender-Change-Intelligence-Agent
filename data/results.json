@@ -1,0 +1,61 @@
+{
+  "test_tenders": 10,
+  "expected": 13,
+  "candidates": 20,
+  "results": [
+    {
+      "method": "Text diff",
+      "critical_recall": 1.0,
+      "false_alerts": 3,
+      "citation_accuracy": 0.8125,
+      "detected": 13,
+      "alerts": 16,
+      "correct_citations": 13,
+      "errors": [
+        "TENDER/2026-27/222 | false alert | Submission deadline",
+        "TENDER/2025-26/668 | false alert | Submission deadline",
+        "TENDER/2025-26/358 | false alert | Submission deadline"
+      ]
+    },
+    {
+      "method": "Rules",
+      "critical_recall": 1.0,
+      "false_alerts": 0,
+      "citation_accuracy": 1.0,
+      "detected": 13,
+      "alerts": 13,
+      "correct_citations": 13,
+      "errors": []
+    },
+    {
+      "method": "Classifier",
+      "critical_recall": 1.0,
+      "false_alerts": 0,
+      "citation_accuracy": 1.0,
+      "detected": 13,
+      "alerts": 13,
+      "correct_citations": 13,
+      "errors": []
+    },
+    {
+      "method": "Classifier + evidence check",
+      "critical_recall": 1.0,
+      "false_alerts": 0,
+      "citation_accuracy": 1.0,
+      "detected": 13,
+      "alerts": 13,
+      "correct_citations": 13,
+      "errors": []
+    },
+    {
+      "method": "Rules + evidence check",
+      "critical_recall": 1.0,
+      "false_alerts": 0,
+      "citation_accuracy": 1.0,
+      "detected": 13,
+      "alerts": 13,
+      "correct_citations": 13,
+      "errors": []
+    }
+  ]
+}

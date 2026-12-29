@@ -1,0 +1,1969 @@
+[
+  {
+    "index": 0,
+    "tid": "TENDER/2026-27/393",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-12-17 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "4b4a05452c3d87ac2afb3f346f48a875dd12adc7904971af30e162ab33974f58",
+      "fd1b91d64b99ff9179f634eea3e98cd144212e01b48356fb64c87235dddcbd1d"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-12-17 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "tid": "TENDER/2026-27/341",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-12-16 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "07ea89c1ebe09122e796f07398338328167e9dcb65592e34561418b4ee4c3851",
+      "f4e496e82b77eeb1bc92a040c78d55f699a6d15c15cc949b33d91b1491e60a7a"
+    ],
+    "pages": [
+      11,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-12-16 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "tid": "17/IITPKD/EWD/2026-27/357",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2026-12-11 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2026-12-11 11:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "e57939d292f46f6d1b43fd31293f33deed2fd48455aedfcc129a1f2feccf20bb",
+      "5286889d82b45ac6dc78e0d6dd3ecec871bad9f6419360fe69dc4c504479db4a"
+    ],
+    "pages": [
+      60,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-12-11 11:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-12-11 11:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "tid": "TENDER/2026-27/333",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Beam size",
+        "old_page": 8,
+        "new_page": 2,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "0f1d7d13871bdb5ac791f23d002ec236e739ee55d7323c7765e06f34eb363003",
+      "ad4e27e5e8110932452e6c76591f875fe150571f45c484815cabc34639afca95"
+    ],
+    "pages": [
+      13,
+      6
+    ],
+    "predictions": [
+      {
+        "field": "Beam size",
+        "old_page": 8,
+        "new_page": 2,
+        "time": null,
+        "flagged": false
+      },
+      {
+        "field": "Beam size",
+        "old_page": 8,
+        "new_page": 2,
+        "time": null,
+        "flagged": false
+      },
+      {
+        "field": "Quantity",
+        "old_page": null,
+        "new_page": 5,
+        "time": null,
+        "flagged": true
+      },
+      {
+        "field": "Warranty",
+        "old_page": 10,
+        "new_page": 5,
+        "time": null,
+        "flagged": false
+      },
+      {
+        "field": "Warranty",
+        "old_page": 5,
+        "new_page": 5,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "tid": "TENDER/2026-27/PRJ_015",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-11-25 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "2341ee24c0cd6012da3ad3787c4a1d0bc74d1a411431dda2715c6b1de4f9f164",
+      "720f1f21583ce1d5102bd1ab26195d1f16908bffdc9c0a162db84531964509bf"
+    ],
+    "pages": [
+      18,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-11-25 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "tid": "TENDER/2026-27/222",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-11-04 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "3aac62c26b2511e46b3b323b022be2d443ba084895b0dd4785873dd722087b66",
+      "49d76f7b1a96c2e9bab89a161e1c72b2286e39cf565cbab1bf5bd89bb930eb7c"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-11-04 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "tid": "IITPKD/SS/Mitra/2026-27/001",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-10-09 12:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "03a7153ff0c8251c357e759b0c9cf69b13d96c9d76b24fe3db4f0e31e5f1654b",
+      "3ddb916e3a9b4d7b297270d86daa39a9fb3c78ab2e7b49c459b8966fc9bf089e"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-10-09 12:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "tid": "17/IITPKD/EWD/2026-27/109",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2026-08-03 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2026-08-03 11:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "f11cdb110666a45d7af7c307851d35a8ad39cea0e969894abfc19dcc599ac78f",
+      "82c88c1dcc1575bfe3b1b07ee14af32d3c5e1afa09b366e209cda4b3a471b140"
+    ],
+    "pages": [
+      64,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-08-03 11:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-08-03 11:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "tid": "TENDER/2026-27/PRJ_003",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-07-27 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "acdd55b45393d6f867cf354f7b7c1335331f1a8053a15f7fbee057bdfdad4630",
+      "a2fee589b67fe6f2d51aa266e6d6fc281a7d8cd36dc80c664436c7a3cbe02425"
+    ],
+    "pages": [
+      12,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-27 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "tid": "TENDER/2026-27/019",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2026-07-21 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "a61ffb93274d3c5407ccc17fe542b03ef5285c31e4d97c98c09ea9a416ae2653",
+      "9baeb61c5e330e5c8271e9bb000a3c9a23cec780f2bfb2ba676ff28b81d0583d"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-21 15:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-21 15:15",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "tid": "TENDER/2026-27/018",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-06-21 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "91cd0ef9ea78cd6f1e29a7629f67fbe9af200df90f7edde2a7c37d1912498a28",
+      "818803fc3aa3bc62d4e1bd3d3530f170adad84dd34651a82f02e6551eb57211d"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-06-21 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "tid": "17/IITPKD/EWD/2026-27/153",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2026-07-21 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2026-07-21 11:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "28bc3acde828df8447eace71214914e8b9f1f90709993b4963702f8dd133696b",
+      "a3e140d6d853f43cacce71ac8cf4d02ed4844bbb01a46ae343a9b3e8c94e6896"
+    ],
+    "pages": [
+      33,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-21 11:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-21 11:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "tid": "17/IITPKD/EWD/2026-27/136",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2026-07-20 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2026-07-20 11:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "13b43d2e0d089ea514d803fd9bfa0ddfaef69d07c6b1d6bacce12d5764c3bff7",
+      "5a01eb6c5bb68761b922971bd67feec1fade031280c14ba65986977fd54f3652"
+    ],
+    "pages": [
+      29,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-20 11:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-07-20 11:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "tid": "TENDER/2025-26/642",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-05-05 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "b74023b9b0338afafcfdcae2de9eb38944ac520cd62e1f52aee3577fb6a0d887",
+      "e1f20eb333ba58778d0129f03cca428392fbf71226ffcf6430bb39888ebd0be1"
+    ],
+    "pages": [
+      12,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-05-05 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "tid": "TENDER/2025-26/583",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-04-10 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "67c0d3aa69da6eaf3d1989960ded4f6ba9cdc865d7c45d87a554b474c37d6126",
+      "0e3417a84c05fc8f091b8d55b05501a98b4271f6db847b1f2d4c79f2a57696b4"
+    ],
+    "pages": [
+      21,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-04-10 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "tid": "TENDER/2025-26/668",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Order history",
+        "old_page": 3,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "1497cd2faa18144dde5ec13362d0800d38041185dd6fa2b74b17a10b1a79a187",
+      "bc15d7e03379ea02793be2810852fdcfff1cc05700f2f01823f2df18129d912c"
+    ],
+    "pages": [
+      13,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Order history",
+        "old_page": 3,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "tid": "TENDER/2025-26/459",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-03-27 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "9d4b4d263fc33c5c5f2083648c2d9140e0b77b318748e4d26788335485b096a0",
+      "f99d447974ebddfe971d11a3f4b66c65c8fcf1023130746172a45eebbdbdf75f"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-03-27 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "tid": "TENDER/2025-26/543",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-03-16 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "c859d4c5d662e2b1e759d4b9ce406988f6a2a2ccc060c188c8ff347c606a12ea",
+      "2977a752c08d2960846aaddd873663d631192ac7deaaa6d50026f7c994a48e45"
+    ],
+    "pages": [
+      14,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-03-16 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "tid": "TENDER/2025-26/391-GTE",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-02-23 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "7604607a925e5a3ee3397bcfaf9db30704fef3ebca492ae808b92083c9974eb0",
+      "0a37f333296e2b9d9c7fe1f26f17875c9866ef0a427b6d17688cfa655e712115"
+    ],
+    "pages": [
+      16,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-02-23 11:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "tid": "TENDER/2025-26/434",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-03-05 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Cooling capacity",
+        "old_page": 10,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 2,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "a4fcccdbf235b27de726e64039399cedfe99cc28ba3199ac81c30b57b998aaa3",
+      "bd1be866a442bf618471f762821ddd72064ffa6607d5d967c7f710c528daf9c2"
+    ],
+    "pages": [
+      20,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Cooling capacity",
+        "old_page": 10,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      },
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-03-05 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "tid": "TENDER/2025-26/445",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-02-24 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "fbbbe217afb95c31dac8b010457b06e08b768f946e6fa73aeffac2d37fae8f05",
+      "42aee99c81aecc6284a6adf0ad7915e936a442b7f40c4a805bd8750657982ecf"
+    ],
+    "pages": [
+      22,
+      3
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-02-24 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "tid": "TENDER/2025-26/509",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Quantity",
+        "old_page": 8,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 0,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "439f98b499700e6401b76165f70f429a836266157df0a92a00cf4b68b85b6cd7",
+      "90648c089ec926bca7fe74588973b328c675445c833fcd76b702b1543e03728d"
+    ],
+    "pages": [
+      19,
+      2
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-02-20 15:00",
+        "flagged": true
+      },
+      {
+        "field": "Quantity",
+        "old_page": 8,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      },
+      {
+        "field": "Quantity",
+        "old_page": 10,
+        "new_page": 2,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "tid": "TENDER/2025-26/460",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-02-04 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "8e23f35cd0964fcab97d786bf762658e95af0461c453d983922a69bedd95c9d2",
+      "a57a0fae57a4f6a388b9aed992c4c006ace7f24e42ec430fc06ceaa843001320"
+    ],
+    "pages": [
+      9,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-02-04 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "tid": "TENDER/2025-26/394",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-01-20 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Calibration kit",
+        "old_page": 9,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 2,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "db02e73d241c524dbc4aee671695f7f58135548d61e91f1d561e19c40b0c5af3",
+      "bbeb237927e1e7260f3147d64cffde12e65e3d135ebe2d77965d875febbadd16"
+    ],
+    "pages": [
+      18,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Calibration kit",
+        "old_page": 9,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      },
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-01-20 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "tid": "TENDER/2025-26/372",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2026-01-09 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "ec62aa59b4713265dda3d84191fc41c5455f22e5c5372d9b7cc695ded5000188",
+      "314e607daf78018ae26f0f834b5ee30fd1333b621a5eebf370cb234a5fd9d82b"
+    ],
+    "pages": [
+      9,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2026-01-09 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "tid": "TENDER/2025-26/365",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-12-31 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "76c182a87ead8fbdd5b81011c22c66b92efd35e05d40d348c617f6a2561435bb",
+      "581453d8aee9dbcacc548db625f94fdcc34b2e86ce37032e237f4f49a8129890"
+    ],
+    "pages": [
+      11,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-12-31 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "tid": "TENDER/2025-26/358",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-12-31 17:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "d14be76ffd5014355640864784c89e2cc820c3d9b501bcf1f08062ccf748b282",
+      "443a2b32e9e616519778e1ff59587177a84072471d6a137d6ffca5312370327f"
+    ],
+    "pages": [
+      17,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-12-31 17:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "tid": "TENDER/2025-26/353",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-12-29 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "c6f31f8297f2a6cde02dfbed009f4f4b4eb40d9c122d5c702803d2d86094e209",
+      "7b124fbfa3e3a9b31bd4863f69c091f2f5a3430399f79b94772fe40c00baee9a"
+    ],
+    "pages": [
+      11,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-12-29 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "tid": "TENDER/2025-26/181",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-12-18 17:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "8cd0eb11e27a51cf8cedbad1d0b97a751a481d5f7e6760453906b7988e894f35",
+      "6333e66523dd77877b77d1ec04fac8958c4f6697d830435a64ff6d5343ddd17d"
+    ],
+    "pages": [
+      15,
+      10
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-12-18 17:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "tid": "17/IITPKD/EWD/CIVIL/2025-26/184",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-10-23 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2025-10-23 11:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "6346295e401f8a8078d296b9f4b33f77063803cf3bbf30880047132bf6abace5",
+      "2b844cf8ba5c0f623d82a8c5f6b3fec4f55df7166ba82d30da95c810c29834ba"
+    ],
+    "pages": [
+      36,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-10-23 11:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-10-23 11:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "tid": "TENDER/2025-26/089",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-09-25 17:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "3a610747730d05bb72754e088f483cf1438e457f63c740c76429c6824a2cb4bb",
+      "372facf4c9f537e71ea1a7b95abbf22a566dcb2d0a2d734791826bdfadafebb4"
+    ],
+    "pages": [
+      13,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-25 17:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "tid": "TENDER/2023-24/215",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-09-22 17:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Detector",
+        "old_page": 9,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "f7780b106e7651da19c6d156e75a63af06d287a45a07f36cc389b99a8409c85f",
+      "bfccb4536bdbf1ad5a0b6fc01e8bdf7add6eacf4217a6c23d3b517a49ee05c8f"
+    ],
+    "pages": [
+      17,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-22 17:00",
+        "flagged": false
+      },
+      {
+        "field": "Detector",
+        "old_page": 9,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "tid": "17/IITPKD/EWD/2025-26/175",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-09-22 11:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2025-09-22 11:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "847e55a993355eef4f659c79ceef324b0433516b2cf1daa2fe44d790c658e689",
+      "eec9619a27ab97e2464e390f7c306d84d22c817bad35a6b6434f1a82fc8f78a6"
+    ],
+    "pages": [
+      40,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-22 11:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-22 11:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "tid": "TENDER/2025-26/148",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-09-16 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "3e6431940d9e04689deb8159531f6689cf0807e374c41f35bbb6cee3d79a8c7f",
+      "982d1db4e04b3955945ae57d38138adbe68a344205c8d5dca5bcb1f355b3e90d"
+    ],
+    "pages": [
+      15,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-16 15:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-16 15:30",
+        "flagged": false
+      },
+      {
+        "field": "Bid security",
+        "old_page": 11,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "tid": "TENDER/2025-26/PRJ_004",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-09-13 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "e66e36e20e192c141213ba04cc68791cd8f109b1660d4147552cbc6812d8df83",
+      "3fda5df1bc65b9140bc3e80878add357a39fdbd58896d741f84735ec8490417e"
+    ],
+    "pages": [
+      29,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-09-13 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "tid": "17/IITPKD/EWD/2025-26/053",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-06-20 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2025-06-20 15:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "a53a37f1b7a798c9d48572c3beee8eeadb75d66326d2a974b1da7238636d13bb",
+      "bfe9033b5a4cac89c4e848fcff80eac59468284bea9a7da414aa0e7e25d8e535"
+    ],
+    "pages": [
+      32,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-06-20 15:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-06-20 15:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "tid": "17/IITPKD/EWD/2025-26/054",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-06-20 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2025-06-20 15:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "ab8a912d5e60a337e988e33341e51688c803dab6f1c6785114fccc3b43ef720a",
+      "8728a2aaff4f4625719f16eabd23c42c0da811d55fc17063a43ad716fb81fe30"
+    ],
+    "pages": [
+      33,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-06-20 15:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-06-20 15:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "tid": "17/IITPKD/EWD/2025-26/068",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 0,
+        "new_time": "2025-06-17 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": "2025-06-17 15:30",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "9509802006b6194e397339b80bf0e5e09d526be2fbc57af33336890fe97cdb19",
+      "db21016fee96b0ecf39b2e86d4497628c27f3d918fe88c33fa9fe332475e216c"
+    ],
+    "pages": [
+      31,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-06-17 15:00",
+        "flagged": false
+      },
+      {
+        "field": "Bid opening",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-06-17 15:30",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "tid": "TENDER/2024-25/540",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-03-25 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "5c4c8661c2df0ec30b9dbd17f337e142ea9e13f78cd9a2fdf4fb8e246db439c0",
+      "9de35af350eb220741f6dcf085f23aa1efe0064e0eb34a0ff01bda9f1a7d71d5"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-03-25 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "tid": "TENDER/2024-25/462",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-02-27 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "4b5a83f1fcc0a898c48e161863523a85e13a33353adaf8717daa4c89512d4ed8",
+      "1bcf02124ff5733bdd85f635bb3eb1b96640d01356b2483bcb12e4310d96ec2e"
+    ],
+    "pages": [
+      14,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-02-27 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "tid": "TENDER/2024-25/PRJ_022",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-02-03 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "e19dad1a9a5bf147aeccd42c09403ac1f43270dcc055dfbd00c19942aaa36874",
+      "b1294411e11f574f01ed797ff01d800b09bc0c65ee54172bc2d3906e4499abf0"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-02-03 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "tid": "TENDER/2024-25/351",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2025-01-30 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "f749ee207f001d8c7ae69016824d25bf99d5ffbff40f8a61d089cec37f2a588e",
+      "bbbfe811fc75805c9b9f47bfb427c2382bec538c53d8624ed485bbcee336e3ce"
+    ],
+    "pages": [
+      13,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2025-01-30 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "tid": "TENDER/2024-25/229",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2024-10-23 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "dc6f64fff3f32446df9bc6c59578428908a6477740c00d71de276993e4a4e244",
+      "00f5be520b452b5047c7317b42072b73f6e55f03b23be9de95d0ad618a568440"
+    ],
+    "pages": [
+      11,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2024-10-23 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "tid": "TENDER/2024-25/136",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Measurement angles",
+        "old_page": 8,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 1,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "4482a5191f291ffb9af8e1e6236bd21b17e887d221af422612807b1c82a5f5ab",
+      "daacc8e74f33eaa815c1930d29c8f40f836f78dcfe8681f42566696eeffdf380"
+    ],
+    "pages": [
+      11,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Measurement angles",
+        "old_page": 8,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "tid": "TENDER/2024-25/148",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2024-09-20 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "e26c6d4a26370407e3e81b2afbcd8e844e8f9dca4780124b315031a2e3ccab43",
+      "fde912de22de8d4a6e1545a0b07c50450a539f5f0413a0adf31fe78c809b461e"
+    ],
+    "pages": [
+      11,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2024-09-20 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 45,
+    "tid": "TENDER/2024-25/PRJ_011",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Supplier eligibility",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 1,
+        "new_index": 2,
+        "new_time": null,
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "b58336c9c061c87f63a4a77a7e314705118d74bbe5c0bf361d98c3c7043b669a",
+      "c6ef7d38735093827a4f96bbdd49aaafd60d5989d9477b0b5cb5db2566c840d0"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Supplier eligibility",
+        "old_page": 1,
+        "new_page": 1,
+        "time": null,
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "tid": "GTE/2024-25/055",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2024-09-05 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "12981c4befa3575570d1b90044a6f5c2975dd19760f48eeb840794216770c15b",
+      "6337dfa494053c1825ddee5beacdb86835aa1b51d2569aa988e49a94b8dd3c82"
+    ],
+    "pages": [
+      16,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2024-09-05 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "tid": "TENDER/2024-25/094",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2024-08-30 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "d0fe2e44487cbacb327f11c7b610fdde31eaebf317355a3939a358fa1fc079c0",
+      "095a270c7a3de655a68831467cc144b43d681e234213438d7ac4e1ce5acd2e6d"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2024-08-30 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "tid": "TENDER/2024-25/PRJ_009",
+    "split": "train",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2024-08-27 15:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "60ef262e4d909509a81545c9625a2e2abcce91289ad81bf03c9a108af8102562",
+      "b3382ada28bc718040f076c09f8037fa8931501de6084ed8cef63a624460074f"
+    ],
+    "pages": [
+      10,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2024-08-27 15:00",
+        "flagged": false
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "tid": "TENDER/2024-25/PRJ_003",
+    "split": "test",
+    "targets": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "old_index": 0,
+        "new_index": 1,
+        "new_time": "2024-06-04 10:00",
+        "field_hit": true,
+        "pages_hit": true
+      }
+    ],
+    "hashes": [
+      "62c8bb32c05bc06523e354e8aa382a3b730b07317aa674f71e211a2de9b36d66",
+      "57d0c172309c62c49748c05bc08d91009111bbcb2eef3574b88b8250d24af1c2"
+    ],
+    "pages": [
+      9,
+      1
+    ],
+    "predictions": [
+      {
+        "field": "Submission deadline",
+        "old_page": 1,
+        "new_page": 1,
+        "time": "2024-06-04 10:00",
+        "flagged": false
+      }
+    ]
+  }
+]
